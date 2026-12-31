@@ -88,7 +88,7 @@ end function;
   where p is the prime ramifying in k.
 
   For d = -4 and d = -8 with t_K in {1, 2} (that is, h_K^* in {1, 2}),
-  the sharper residue bound of [Loub07, Theorem 9] is used instead
+  the sharper residue bound of [Loub07, Theorem 8] is used instead
   (Remark 3.10).
 */
 
